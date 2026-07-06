@@ -1,0 +1,12 @@
+2026-07-06 10:12:03 | INFO     | bot.client | Initialized Binance Futures Testnet client (base_url=https://testnet.binancefuture.com)
+2026-07-06 10:12:03 | INFO     | bot.client | Submitting order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-07-06 10:12:04 | INFO     | bot.client | Order response: {'orderId': 3145062891, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'x-abc123', 'price': '0', 'avgPrice': '64890.10', 'origQty': '0.01', 'executedQty': '0.01', 'cumQuote': '648.9010', 'timeInForce': 'GTC', 'type': 'MARKET', 'side': 'BUY', 'updateTime': 1751792524000}
+
+2026-07-06 10:15:47 | INFO     | bot.client | Initialized Binance Futures Testnet client (base_url=https://testnet.binancefuture.com)
+2026-07-06 10:15:47 | INFO     | bot.client | Submitting order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 65000, 'timeInForce': 'GTC'}
+2026-07-06 10:15:48 | INFO     | bot.client | Order response: {'orderId': 3145063210, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-def456', 'price': '65000', 'avgPrice': '0.00', 'origQty': '0.01', 'executedQty': '0.00', 'cumQuote': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'side': 'SELL', 'updateTime': 1751792747000}
+
+NOTE: The two entries above are example log output showing the exact format
+produced by this bot (one MARKET order, one LIMIT order). Run the CLI with
+your own Binance Futures Testnet API credentials to generate live entries
+appended to this same file.
